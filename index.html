@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="./css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <title>Реалист Факторинг</title>
+</head>
+
+<body>
+  <header class="header" id="header">
+    <div class="header-container">
+      <div class="logo"><img src="./img/logo.svg" alt="logo"></div>
+
+      <nav class="nav">
+        <ul class="nav-list">
+          <li><a href="#about" class="nav-link">О компании</a></li>
+          <li><a href="#services" class="nav-link">Услуги</a></li>
+          <li><a href="#news" class="nav-link">Новости</a></li>
+          <li><a href="#contacts" class="nav-link">Контакты</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#contact" class="header-button">Связаться</a>
+      </div>
+
+      <button class="mobile-toggle" id="mobileToggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <nav class="mobile-menu" id="mobileMenu">
+    <ul class="mobile-nav-list">
+      <li><a href="#about" class="mobile-nav-link">О компании</a></li>
+      <li><a href="#services" class="mobile-nav-link">Услуги</a></li>
+      <li><a href="#news" class="mobile-nav-link">Новости</a></li>
+      <li><a href="#contacts" class="mobile-nav-link">Контакты</a></li>
+    </ul>
+    <div class="mobile-actions">
+      <a href="#contact" class="header-button">Связаться</a>
+    </div>
+  </nav>
+  <main class="main">
+    <section class="slider-block">
+      <div class="container">
+        <div class="slider-container">
+          <div class="slider">
+            <div class="slide slide-1">
+              <div class="slide-content">
+                <h2>Установим лимит за один день</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Totam eligendi nulla velit minima possimus
+                  beatae temporibus. Excepturi quibusdam, vitae explicabo assumenda cumque praesentium quae quasi
+                  officia similique qui quia esse?</p>
+                <a href="#" class="btn">Начать инвестировать</a>
+              </div>
+            </div>
+
+            <div class="slide slide-2">
+              <div class="slide-content">
+                <h2>Электронный документооборот</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quia ullam vero eos odio magni sit debitis
+                  eum ratione optio delectus a, tenetur quae placeat, quisquam nesciunt accusamus animi dignissimos!
+                  Eius?</p>
+                <a href="#" class="btn">Узнать условия</a>
+              </div>
+            </div>
+
+            <div class="slide slide-3">
+              <div class="slide-content">
+                <h2>Международный факторинг</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. In consectetur, deserunt reprehenderit
+                  veritatis vel provident amet vitae saepe corporis praesentium quisquam perspiciatis excepturi nihil
+                  nam tempora reiciendis quia voluptate tenetur.</p>
+                <a href="#" class="btn">Открыть счет</a>
+              </div>
+            </div>
+
+            <div class="slide slide-4">
+              <div class="slide-content">
+                <h2>Упрощенные требования к размеру бизнеса</h2>
+                <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Laudantium eum quidem commodi unde saepe
+                  minima eos ex beatae accusamus fugit, velit adipisci possimus aperiam facere quia quis molestiae
+                  voluptates fuga.</p>
+                <a href="#" class="btn">Стать клиентом</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="slider-arrows">
+            <div class="arrow arrow-prev">
+              <i class="fas fa-chevron-left"></i>
+            </div>
+            <div class="arrow arrow-next">
+              <i class="fas fa-chevron-right"></i>
+            </div>
+          </div>
+        </div>
+
+        <div class="slider-nav">
+          <div class="nav-dot active"></div>
+          <div class="nav-dot"></div>
+          <div class="nav-dot"></div>
+          <div class="nav-dot"></div>
+        </div>
+
+        <div class="stats">
+          <div class="stat-item">
+            <div class="stat-number">15+</div>
+            <div class="stat-text">Лет на рынке</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number">500k</div>
+            <div class="stat-text">Довольных клиентов</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number">$12B</div>
+            <div class="stat-text">Под управлением</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number">24/7</div>
+            <div class="stat-text">Поддержка клиентов</div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="services">
+      <div class="container">
+        <div class="block-header">
+          <h2>УСЛУГИ</h2>
+          <p>Современные решения для бизнеса любого масштаба</p>
+        </div>
+
+        <div class="services-grid">
+          <!-- Карточка 1 -->
+          <div class="service-card">
+            <div class="floating-shapes">
+              <div class="shape shape-1"></div>
+              <div class="shape shape-2"></div>
+            </div>
+            <div class="card-icon">
+              <i class="fas fa-chart-line"></i>
+            </div>
+            <div class="card-content">
+              <h3>Факторинг с регрессом</h3>
+              <ul>
+                <li>Дополнительный период ожидания к отсрочке</li>
+                <li>Работа с дебиторами разного уровня крупности</li>
+                <li>Минимальные сроки рассмотрения заявок</li>
+              </ul>
+            </div>
+            <a href="#" class="card-cta">Узнать больше</a>
+          </div>
+
+          <!-- Карточка 2 -->
+          <div class="service-card">
+            <div class="floating-shapes">
+              <div class="shape shape-1"></div>
+              <div class="shape shape-2"></div>
+            </div>
+            <div class="card-icon">
+              <i class="fas fa-hand-holding-usd"></i>
+            </div>
+            <div class="card-content">
+              <h3>Корпоративное кредитование</h3>
+              <ul>
+                <li>Кредиты под залог имущества и активов</li>
+                <li>Рефинансирование существующих кредитов</li>
+                <li>Индивидуальные условия погашения</li>
+              </ul>
+            </div>
+            <a href="#" class="card-cta">Узнать больше</a>
+          </div>
+
+          <!-- Карточка 3 -->
+          <div class="service-card">
+            <div class="floating-shapes">
+              <div class="shape shape-1"></div>
+              <div class="shape shape-2"></div>
+            </div>
+            <div class="card-icon">
+              <i class="fas fa-coins"></i>
+            </div>
+            <div class="card-content">
+              <h3>Инвестиционные продукты</h3>
+              <ul>
+                <li>Структурированные инвестиционные продукты</li>
+                <li>Доверительное управление активами</li>
+                <li>Доступ к международным рынкам</li>
+              </ul>
+            </div>
+            <a href="#" class="card-cta">Узнать больше</a>
+          </div>
+
+          <!-- Карточка 4 -->
+          <div class="service-card">
+            <div class="floating-shapes">
+              <div class="shape shape-1"></div>
+              <div class="shape shape-2"></div>
+            </div>
+            <div class="card-icon">
+              <i class="fas fa-shield-alt"></i>
+            </div>
+            <div class="card-content">
+              <h3>Страхование активов</h3>
+              <ul>
+                <li>Защита от финансовых рисков</li>
+                <li>Страхование коммерческой недвижимости</li>
+                <li>Киберстрахование для бизнеса</li>
+              </ul>
+            </div>
+            <a href="#" class="card-cta">Узнать больше</a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="feedback">
+      <div class="form-container">
+        <div class="block-header">
+          <h2>СВЯЖИТЕСЬ С НАМИ</h2>
+          <p>Оставьте заявку и наш специалист свяжется с вами в течение 15 минут</p>
+        </div>
+
+        <form class="contact-form">
+          <div class="form-shapes">
+            <div class="form-shape form-shape-1"></div>
+            <div class="form-shape form-shape-2"></div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label">Имя</label>
+              <input type="text" class="form-input" placeholder="Ваше имя" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Фамилия</label>
+              <input type="text" class="form-input" placeholder="Ваша фамилия" required>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label">Email</label>
+              <input type="email" class="form-input" placeholder="your@email.com" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Телефон</label>
+              <input type="tel" class="form-input" placeholder="+7 (XXX) XXX-XX-XX" required>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label">Услуга</label>
+              <select class="form-select" required>
+                <option value="" disabled selected>Выберите услугу</option>
+                <option value="factoring">Факторинг с регрессом</option>
+                <option value="credit">Корпоративное кредитование</option>
+                <option value="investment">Инвестиционные продукты</option>
+                <option value="insurance">Страхование активов</option>
+                <option value="other">Другая услуга</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label">Сообщение</label>
+              <textarea class="form-textarea" placeholder="Расскажите о ваших потребностях..."></textarea>
+            </div>
+          </div>
+
+          <div class="checkbox-group">
+            <input type="checkbox" class="form-checkbox" id="consent" required>
+            <label for="consent" class="checkbox-label">
+              Я соглашаюсь на обработку персональных данных и принимаю
+              <a href="#">условия конфиденциальности</a>
+            </label>
+          </div>
+
+          <button type="submit" class="submit-btn">
+            ОТПРАВИТЬ ЗАЯВКУ
+          </button>
+        </form>
+      </div>
+    </section>
+    <section class="partners">
+      <div class="partners-container">
+        <div class="block-header">
+          <h2>НАШИ ПАРТНЕРЫ</h2>
+          <p>Сотрудничаем с ведущими компаниями и финансовыми институтами</p>
+        </div>
+
+        <div class="partners-grid">
+          <!-- Партнер 1 -->
+          <div class="partner-card">
+            <img src="./img/partners/realist.jpeg" alt="Finance Group" class="partner-logo">
+            <div class="partner-name">Реалист банк</div>
+          </div>
+
+          <!-- Партнер 2 -->
+          <div class="partner-card">
+            <img src="./img/partners/realist.jpeg" alt="Finance Group" class="partner-logo">
+            <div class="partner-name">Реалист банк</div>
+          </div>
+
+          <!-- Партнер 3 -->
+          <div class="partner-card">
+            <img src="./img/partners/realist.jpeg" alt="Finance Group" class="partner-logo">
+            <div class="partner-name">Реалист банк</div>
+          </div>
+
+          <!-- Партнер 4 -->
+          <div class="partner-card">
+            <img src="./img/partners/realist.jpeg" alt="Finance Group" class="partner-logo">
+            <div class="partner-name">Реалист банк</div>
+          </div>
+        </div>
+
+        <!-- Бегущая строка партнеров -->
+        <div class="partners-scroll">
+          <div class="scroll-track">
+            <img src="./img/partners/realist.jpeg" alt="Partner 1" class="scroll-item">
+            <img src="./img/partners/realist.jpeg" alt="Partner 2" class="scroll-item">
+            <img src="./img/partners/realist.jpeg" alt="Partner 3" class="scroll-item">
+            <img src="./img/partners/realist.jpeg" alt="Partner 4" class="scroll-item">
+            <!-- Дубликаты для бесшовной анимации -->
+            <img src="./img/partners/realist.jpeg" alt="Partner 1" class="scroll-item">
+            <img src="./img/partners/realist.jpeg" alt="Partner 2" class="scroll-item">
+            <img src="./img/partners/realist.jpeg" alt="Partner 3" class="scroll-item">
+            <img src="./img/partners/realist.jpeg" alt="Partner 4" class="scroll-item">
+          </div>
+        </div>
+
+        <div class="partners-stats">
+          <div class="stat-item">
+            <div class="stat-number">50+</div>
+            <div class="stat-text">Партнеров по всему миру</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number">15</div>
+            <div class="stat-text">Лет успешного сотрудничества</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number">$2B+</div>
+            <div class="stat-text">Совместных проектов</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number">98%</div>
+            <div class="stat-text">Довольных партнеров</div>
+          </div>
+        </div>
+
+        <div class="partners-cta">
+          <p class="cta-text">Станьте нашим партнером и получите эксклюзивные условия для развития вашего бизнеса</p>
+          <a href="#contact" class="cta-button">СТАТЬ ПАРТНЕРОМ</a>
+        </div>
+      </div>
+    </section>
+    <section class="faq">
+      <div class="faq-container">
+        <div class="block-header">
+          <h2>ЧАСТО ЗАДАВАЕМЫЕ ВОПРОСЫ</h2>
+          <p>Здесь вы найдете ответы на самые популярные вопросы о наших услугах</p>
+        </div>
+
+        <div class="faq-grid">
+          <!-- Вопрос 1 -->
+          <div class="faq-item">
+            <div class="faq-question">
+              <div class="question-text">Что такое факторинг с регрессом и как он работает?</div>
+              <div class="faq-icon"></div>
+            </div>
+            <div class="faq-answer">
+              <div class="answer-content">
+                <p>Факторинг с регрессом — это финансовая услуга, при которой мы выкупаем вашу дебиторскую задолженность
+                  с правом обратного требования к вам в случае неплатежа дебитора.</p>
+                <p>Основные этапы работы:</p>
+                <ul>
+                  <li>Вы предоставляете товары/услуги с отсрочкой платежа</li>
+                  <li>Мы финансируем до 90% от суммы задолженности</li>
+                  <li>Дебитор оплачивает напрямую нам</li>
+                  <li>Мы перечисляем вам оставшиеся средства за вычетом комиссии</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Вопрос 2 -->
+          <div class="faq-item">
+            <div class="faq-question">
+              <div class="question-text">Какие документы нужны для оформления корпоративного кредита?</div>
+              <div class="faq-icon"></div>
+            </div>
+            <div class="faq-answer">
+              <div class="answer-content">
+                <p>Для рассмотрения заявки на корпоративный кредит потребуются:</p>
+                <ul>
+                  <li>Учредительные документы компании</li>
+                  <li>Финансовая отчетность за последние 2 года</li>
+                  <li>Налоговые декларации</li>
+                  <li>Бизнес-план или описание целей кредитования</li>
+                  <li>Документы по обеспечению (если имеется)</li>
+                </ul>
+                <p>Полный список документов наш менеджер предоставит после консультации.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Вопрос 3 -->
+          <div class="faq-item">
+            <div class="faq-question">
+              <div class="question-text">Какова минимальная сумма для инвестирования?</div>
+              <div class="faq-icon"></div>
+            </div>
+            <div class="faq-answer">
+              <div class="answer-content">
+                <p>Мы предлагаем различные инвестиционные продукты с разными порогами входа:</p>
+                <ul>
+                  <li>Стандартные инвестиционные счета — от 500 000 ₽</li>
+                  <li>Премиальные портфели — от 2 000 000 ₽</li>
+                  <li>Эксклюзивные стратегии — от 10 000 000 ₽</li>
+                  <li>Корпоративное инвестирование — от 5 000 000 ₽</li>
+                </ul>
+                <p>Для новых клиентов мы предлагаем специальные условия с пониженным порогом входа.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Вопрос 4 -->
+          <div class="faq-item">
+            <div class="faq-question">
+              <div class="question-text">С какими отраслями вы работаете?</div>
+              <div class="faq-icon"></div>
+            </div>
+            <div class="faq-answer">
+              <div class="answer-content">
+                <p>Мы работаем с широким спектром отраслей, включая:</p>
+                <ul>
+                  <li>Производство и промышленность</li>
+                  <li>Торговля и дистрибуция</li>
+                  <li>ИТ и технологии</li>
+                  <li>Строительство и недвижимость</li>
+                  <li>Транспорт и логистика</li>
+                  <li>Сельское хозяйство</li>
+                  <li>Услуги и консалтинг</li>
+                </ul>
+                <p>Для некоторых специфических отраслей у нас есть специальные программы финансирования.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Вопрос 5 -->
+          <div class="faq-item">
+            <div class="faq-question">
+              <div class="question-text">Как быстро рассматривается заявка на финансирование?</div>
+              <div class="faq-icon"></div>
+            </div>
+            <div class="faq-answer">
+              <div class="answer-content">
+                <p>Сроки рассмотрения заявок зависят от типа услуги и комплектности документов:</p>
+                <ul>
+                  <li>Факторинг — 1-2 рабочих дня</li>
+                  <li>Экспресс-кредитование — до 3 рабочих дней</li>
+                  <li>Корпоративные кредиты — 5-7 рабочих дней</li>
+                  <li>Инвестиционные продукты — 2-3 рабочих дня</li>
+                  <li>Сложные структурированные сделки — от 10 рабочих дней</li>
+                </ul>
+                <p>При срочных случаях мы предлагаем ускоренное рассмотрение за дополнительную плату.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-contact">
+          <h3>Не нашли ответ на свой вопрос?</h3>
+          <p>Наши специалисты всегда готовы помочь и проконсультировать по любым вопросам</p>
+          <a href="#contact" class="contact-button">ЗАДАТЬ ВОПРОС</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="footer-shapes">
+      <div class="footer-shape footer-shape-1"></div>
+      <div class="footer-shape footer-shape-2"></div>
+    </div>
+
+    <div class="footer-container">
+      <div class="footer-main">
+        <div class="footer-brand">
+          <div class="logo"><img src="./img/logo.svg" alt="logo"></div>
+          <p class="footer-description">
+            Современные финансовые решения для бизнеса и частных клиентов.
+            Мы помогаем расти вашему капиталу с 2008 года.
+          </p>
+          <div class="footer-social">
+            <a href="#" class="social-link"><i class="fab fa-vk"></i></a>
+            <a href="#" class="social-link"><i class="fab fa-telegram"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-column">
+          <h4 class="footer-title">Продукты</h4>
+          <ul class="footer-links">
+            <li><a href="#"><i class="fas fa-chevron-right"></i>Факторинг с регрессом</a></li>
+            <li><a href="#"><i class="fas fa-chevron-right"></i> Факторинг без регресса</a></li>
+            <li><a href="#"><i class="fas fa-chevron-right"></i>Международный факторинг</a></li>
+            <li><a href="#"><i class="fas fa-chevron-right"></i>Агентский факторинг</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-column">
+          <h4 class="footer-title">Компания</h4>
+          <ul class="footer-links">
+            <li><a href="#"><i class="fas fa-chevron-right"></i> О компании</a></li>
+            <li><a href="#"><i class="fas fa-chevron-right"></i> Услуги</a></li>
+            <li><a href="#"><i class="fas fa-chevron-right"></i> Новости</a></li>
+            <li><a href="#"><i class="fas fa-chevron-right"></i> Контакты</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-column">
+          <h4 class="footer-title">Контакты</h4>
+          <ul class="footer-contact">
+            <li>
+              <i class="fas fa-map-marker-alt"></i>
+              <span class="contact-text">
+                <strong>Адрес:</strong>
+                Москва, ул. Станиславского, д. 4, стр. 1
+              </span>
+            </li>
+            <li>
+              <i class="fas fa-phone"></i>
+              <span class="contact-text">
+                <strong>Телефон:</strong>
+                +7 (499) 968-94-23
+              </span>
+            </li>
+            <li>
+              <i class="fas fa-envelope"></i>
+              <span class="contact-text">
+                <strong>Email:</strong>
+                mailbox@realistbank.ru
+              </span>
+            </li>
+            <li>
+              <i class="fas fa-clock"></i>
+              <span class="contact-text">
+                <strong>Часы работы:</strong>
+                Пн-Пт: 9:00-18:00
+              </span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-copyright">© 2025 Реалист Факторинг. Все права защищены.</p>
+        <div class="footer-legal">
+          <a href="#">Политика конфиденциальности</a>
+          <a href="#">Условия использования</a>
+          <a href="#">Пользовательское соглашение</a>
+          <a href="#">Карта сайта</a>
+        </div>
+      </div>
+    </div>
+
+    <a href="#" class="back-to-top" id="backToTop">
+      <i class="fas fa-chevron-up"></i>
+    </a>
+  </footer>
+  <script src="./js/script.js"></script>
+</body>
+
+</html>

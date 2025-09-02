@@ -1,0 +1,680 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Услуги - FinancePro</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #0c0e2a 0%, #1a1f4b 100%);
+            color: #fff;
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+        
+        /* Хедер */
+        .header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            background: rgba(10, 12, 28, 0.95);
+            backdrop-filter: blur(20px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            z-index: 1000;
+            transition: all 0.3s ease;
+        }
+        
+        .header.scrolled {
+            background: rgba(10, 12, 28, 0.98);
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+        }
+        
+        .header-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 80px;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+            text-decoration: none;
+        }
+        
+        .logo-text {
+            font-size: 2.2rem;
+            font-weight: 700;
+            background: linear-gradient(90deg, #1D4E9E 0%, #00c6ff 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            transition: all 0.3s ease;
+        }
+        
+        .nav {
+            display: flex;
+            align-items: center;
+        }
+        
+        .nav-list {
+            display: flex;
+            list-style: none;
+            gap: 40px;
+            margin-right: 40px;
+        }
+        
+        .nav-link {
+            color: #e0e0ff;
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 1.1rem;
+            transition: all 0.3s ease;
+            position: relative;
+            padding: 5px 0;
+        }
+        
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: linear-gradient(90deg, #1D4E9E 0%, #00c6ff 100%);
+            transition: width 0.3s ease;
+        }
+        
+        .nav-link:hover::after {
+            width: 100%;
+        }
+        
+        .nav-link.active {
+            color: #fff;
+        }
+        
+        .nav-link.active::after {
+            width: 100%;
+        }
+        
+        .header-button {
+            padding: 12px 30px;
+            background: linear-gradient(90deg, #1D4E9E 0%, #00c6ff 100%);
+            color: white;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 15px rgba(29, 78, 158, 0.3);
+        }
+        
+        .header-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(29, 78, 158, 0.4);
+        }
+        
+        /* Герой секция */
+        .services-hero {
+            padding: 160px 0 80px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .hero-bg {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url('https://images.unsplash.com/photo-1450101499163-c8848c66ca85?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80') center/cover no-repeat;
+            z-index: -1;
+        }
+        
+        .hero-bg::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, rgba(12, 14, 42, 0.9) 0%, rgba(26, 31, 75, 0.8) 100%);
+        }
+        
+        .hero-content {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        .hero-title {
+            font-size: 4rem;
+            margin-bottom: 20px;
+            background: linear-gradient(90deg, #1D4E9E 0%, #00c6ff 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            text-shadow: 0 5px 15px rgba(29, 78, 158, 0.2);
+        }
+        
+        .hero-subtitle {
+            font-size: 1.3rem;
+            color: #e0e0ff;
+            margin-bottom: 40px;
+            line-height: 1.6;
+        }
+        
+        /* Сетка услуг */
+        .services-grid {
+            padding: 80px 0;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+        
+        .services-header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+        
+        .services-header h2 {
+            font-size: 3rem;
+            margin-bottom: 15px;
+            background: linear-gradient(90deg, #1D4E9E 0%, #00c6ff 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            text-shadow: 0 5px 15px rgba(29, 78, 158, 0.2);
+        }
+        
+        .services-header p {
+            font-size: 1.2rem;
+            color: #a0a0d0;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        
+        .services-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+        
+        .service-card {
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 20px;
+            padding: 40px;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            position: relative;
+            overflow: hidden;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            display: flex;
+            flex-direction: column;
+            min-height: 450px;
+        }
+        
+        .service-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 5px;
+            background: linear-gradient(90deg, #1D4E9E 0%, #00c6ff 100%);
+        }
+        
+        .service-card:hover {
+            transform: translateY(-10px) scale(1.02);
+            box-shadow: 0 15px 40px rgba(29, 78, 158, 0.3);
+            background: rgba(255, 255, 255, 0.08);
+        }
+        
+        .card-icon {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, #1D4E9E 0%, #00c6ff 100%);
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 25px;
+            font-size: 32px;
+            box-shadow: 0 5px 15px rgba(29, 78, 158, 0.4);
+        }
+        
+        .card-content {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .card-content h3 {
+            font-size: 2rem;
+            margin-bottom: 15px;
+            color: #fff;
+        }
+        
+        .card-content ul {
+            list-style-type: none;
+            flex: 1;
+            margin-bottom: 25px;
+        }
+        
+        .card-content li {
+            position: relative;
+            padding-left: 25px;
+            margin-bottom: 12px;
+            color: #e0e0ff;
+            line-height: 1.5;
+        }
+        
+        .card-content li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: #00c6ff;
+            font-weight: bold;
+        }
+        
+        .card-cta-container {
+            margin-top: auto;
+            padding-top: 20px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .card-cta {
+            display: inline-block;
+            padding: 12px 25px;
+            background: rgba(255, 255, 255, 0.1);
+            color: white;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            transition: all 0.3s ease;
+            backdrop-filter: blur(10px);
+            width: 100%;
+            text-align: center;
+        }
+        
+        .card-cta:hover {
+            background: linear-gradient(90deg, #1D4E9E 0%, #00c6ff 100%);
+            transform: translateX(5px);
+        }
+        
+        /* Преимущества */
+        .benefits {
+            padding: 80px 0;
+            background: rgba(255, 255, 255, 0.03);
+        }
+        
+        .benefits-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            text-align: center;
+        }
+        
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+        
+        .benefit-item {
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 15px;
+            padding: 30px;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: transform 0.3s ease;
+        }
+        
+        .benefit-item:hover {
+            transform: translateY(-5px);
+        }
+        
+        .benefit-icon {
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(135deg, #1D4E9E 0%, #00c6ff 100%);
+            border-radius: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+            font-size: 24px;
+        }
+        
+        .benefit-title {
+            font-size: 1.3rem;
+            margin-bottom: 15px;
+            color: #fff;
+        }
+        
+        .benefit-text {
+            color: #a0a0d0;
+            line-height: 1.6;
+        }
+        
+        /* CTA секция */
+        .cta-section {
+            padding: 100px 0;
+            text-align: center;
+            background: linear-gradient(135deg, rgba(29, 78, 158, 0.1) 0%, rgba(0, 198, 255, 0.1) 100%);
+        }
+        
+        .cta-content {
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        .cta-title {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+            background: linear-gradient(90deg, #1D4E9E 0%, #00c6ff 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        
+        .cta-text {
+            font-size: 1.2rem;
+            color: #e0e0ff;
+            margin-bottom: 40px;
+            line-height: 1.6;
+        }
+        
+        .cta-button {
+            display: inline-block;
+            padding: 18px 45px;
+            background: linear-gradient(90deg, #1D4E9E 0%, #00c6ff 100%);
+            color: white;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 1.2rem;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 15px rgba(29, 78, 158, 0.4);
+        }
+        
+        .cta-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(29, 78, 158, 0.6);
+        }
+        
+        /* Адаптивность */
+        @media (max-width: 768px) {
+            .hero-title {
+                font-size: 2.5rem;
+            }
+            
+            .services-header h2 {
+                font-size: 2.2rem;
+            }
+            
+            .services-container {
+                grid-template-columns: 1fr;
+            }
+            
+            .service-card {
+                padding: 30px;
+                min-height: 400px;
+            }
+            
+            .card-content h3 {
+                font-size: 1.5rem;
+            }
+            
+            .benefits-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .cta-title {
+                font-size: 2rem;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .hero-title {
+                font-size: 2rem;
+            }
+            
+            .hero-subtitle {
+                font-size: 1.1rem;
+            }
+            
+            .service-card {
+                padding: 25px;
+            }
+            
+            .card-icon {
+                width: 60px;
+                height: 60px;
+                font-size: 24px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Хедер -->
+    <header class="header">
+        <div class="header-container">
+            <a href="#" class="logo">
+                <span class="logo-text">FINANCE<span style="color: #00c6ff;">PRO</span></span>
+            </a>
+            
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="#" class="nav-link">О компании</a></li>
+                    <li><a href="#" class="nav-link active">Услуги</a></li>
+                    <li><a href="#" class="nav-link">Новости</a></li>
+                    <li><a href="#" class="nav-link">Контакты</a></li>
+                </ul>
+            </nav>
+            
+            <div class="header-actions">
+                <a href="#contact" class="header-button">Связаться</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Герой секция -->
+    <section class="services-hero">
+        <div class="hero-bg"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">НАШИ УСЛУГИ</h1>
+            <p class="hero-subtitle">Комплексные финансовые решения для бизнеса любого масштаба. От факторинга до инвестиционного консалтинга.</p>
+        </div>
+    </section>
+
+    <!-- Сетка услуг -->
+    <section class="services-grid">
+        <div class="services-header">
+            <h2>ФИНАНСОВЫЕ РЕШЕНИЯ</h2>
+            <p>Выберите услугу, которая подходит именно вашему бизнесу</p>
+        </div>
+        
+        <div class="services-container">
+            <!-- Услуга 1 -->
+            <div class="service-card">
+                <div class="card-icon">
+                    <i class="fas fa-chart-line"></i>
+                </div>
+                <div class="card-content">
+                    <h3>Факторинг с регрессом</h3>
+                    <ul>
+                        <li>Дополнительный период ожидания к отсрочке</li>
+                        <li>Работа с дебиторами разного уровня крупности</li>
+                        <li>Минимальные сроки рассмотрения заявок</li>
+                        <li>Финансирование до 90% от суммы сделки</li>
+                        <li>Индивидуальные условия для каждого клиента</li>
+                    </ul>
+                </div>
+                <div class="card-cta-container">
+                    <a href="#" class="card-cta">Узнать подробнее</a>
+                </div>
+            </div>
+            
+            <!-- Услуга 2 -->
+            <div class="service-card">
+                <div class="card-icon">
+                    <i class="fas fa-hand-holding-usd"></i>
+                </div>
+                <div class="card-content">
+                    <h3>Корпоративное кредитование</h3>
+                    <ul>
+                        <li>Кредиты под залог имущества и активов</li>
+                        <li>Рефинансирование существующих кредитов</li>
+                        <li>Индивидуальные условия погашения</li>
+                        <li>Льготные ставки для постоянных клиентов</li>
+                        <li>Сроки кредитования от 1 до 5 лет</li>
+                    </ul>
+                </div>
+                <div class="card-cta-container">
+                    <a href="#" class="card-cta">Узнать подробнее</a>
+                </div>
+            </div>
+            
+            <!-- Услуга 3 -->
+            <div class="service-card">
+                <div class="card-icon">
+                    <i class="fas fa-coins"></i>
+                </div>
+                <div class="card-content">
+                    <h3>Инвестиционные продукты</h3>
+                    <ul>
+                        <li>Структурированные инвестиционные продукты</li>
+                        <li>Доверительное управление активами</li>
+                        <li>Доступ к международным рынкам</li>
+                        <li>Консервативные и агрессивные стратегии</li>
+                        <li>Регулярная отчетность и аналитика</li>
+                    </ul>
+                </div>
+                <div class="card-cta-container">
+                    <a href="#" class="card-cta">Узнать подробнее</a>
+                </div>
+            </div>
+            
+            <!-- Услуга 4 -->
+            <div class="service-card">
+                <div class="card-icon">
+                    <i class="fas fa-shield-alt"></i>
+                </div>
+                <div class="card-content">
+                    <h3>Страхование активов</h3>
+                    <ul>
+                        <li>Защита от финансовых рисков</li>
+                        <li>Страхование коммерческой недвижимости</li>
+                        <li>Киберстрахование для бизнеса</li>
+                        <li>Страхование дебиторской задолженности</li>
+                        <li>Комплексные корпоративные программы</li>
+                    </ul>
+                </div>
+                <div class="card-cta-container">
+                    <a href="#" class="card-cta">Узнать подробнее</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Преимущества -->
+    <section class="benefits">
+        <div class="benefits-container">
+            <div class="services-header">
+                <h2>ПОЧЕМУ МЫ?</h2>
+                <p>Наши преимущества для вашего бизнеса</p>
+            </div>
+            
+            <div class="benefits-grid">
+                <div class="benefit-item">
+                    <div class="benefit-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3 class="benefit-title">Скорость</h3>
+                    <p class="benefit-text">Рассмотрение заявок в течение 24 часов. Быстрое принятие решений.</p>
+                </div>
+                
+                <div class="benefit-item">
+                    <div class="benefit-icon">
+                        <i class="fas fa-percentage"></i>
+                    </div>
+                    <h3 class="benefit-title">Выгодные условия</h3>
+                    <p class="benefit-text">Конкурентные ставки и индивидуальный подход к каждому клиенту.</p>
+                </div>
+                
+                <div class="benefit-item">
+                    <div class="benefit-icon">
+                        <i class="fas fa-user-tie"></i>
+                    </div>
+                    <h3 class="benefit-title">Экспертиза</h3>
+                    <p class="benefit-text">15 лет опыта работы на финансовом рынке. Профессиональная команда.</p>
+                </div>
+                
+                <div class="benefit-item">
+                    <div class="benefit-icon">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <h3 class="benefit-title">Поддержка 24/7</h3>
+                    <p class="benefit-text">Персональный менеджер и круглосуточная техническая поддержка.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA секция -->
+    <section class="cta-section">
+        <div class="cta-content">
+            <h2 class="cta-title">ГОТОВЫ НАЧАТЬ СОТРУДНИЧЕСТВО?</h2>
+            <p class="cta-text">Оставьте заявку и наш специалист свяжется с вами для консультации и подбора оптимального решения</p>
+            <a href="#contact" class="cta-button">ОСТАВИТЬ ЗАЯВКУ</a>
+        </div>
+    </section>
+
+    <script>
+        // Эффект при прокрутке для хедера
+        window.addEventListener('scroll', function() {
+            const header = document.querySelector('.header');
+            if (window.scrollY > 50) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+        
+        // Анимация появления элементов
+        document.addEventListener('DOMContentLoaded', function() {
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.opacity = '1';
+                        entry.target.style.transform = 'translateY(0)';
+                    }
+                });
+            }, { threshold: 0.1 });
+            
+            // Наблюдаем за карточками услуг и преимуществ
+            document.querySelectorAll('.service-card, .benefit-item').forEach(item => {
+                item.style.opacity = '0';
+                item.style.transform = 'translateY(30px)';
+                item.style.transition = 'all 0.6s ease';
+                observer.observe(item);
+            });
+        });
+    </script>
+</body>
+</html>
